@@ -79,6 +79,8 @@ Este proyecto simula escenarios reales de:
 
 ---
 
-AUTOR: Cristina Calle Garrido
-Linkedin: https://www.linkedin.com/in/cristina-calle-199b5a1b7/
+AUTOR: Cristina Calle Garrido 
+
+Linkedin: https://www.linkedin.com/in/cristina-calle-199b5a1b7/ 
+
 Correo: criss13cg@gmail.com
